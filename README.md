@@ -1,4 +1,4 @@
-<img src=".github/assets/banner.jpg" alt="Jules Milard, ESME engineer and PhD applicant in software engineering" width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.webp"><img src=".github/assets/banner-light.webp" alt="Jules Milard, ESME engineer and PhD applicant in software engineering" width="100%"></picture>
 
 I am an engineer from **ESME** (France) applying for a **PhD in software engineering**.
 
@@ -13,7 +13,7 @@ preceded each decision, and drafted sourced ADRs with open-weight language model
 
 ### Selected work
 
-<a href="https://julesmilard.com"><img src=".github/assets/julesmilard.jpg" alt="julesmilard.com, my portfolio" width="100%"></a>
+<a href="https://julesmilard.com"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/julesmilard-dark.webp"><img src=".github/assets/julesmilard-light.webp" alt="julesmilard.com, my portfolio" width="100%"></picture></a>
 
 **[julesmilard.com](https://julesmilard.com)** · my portfolio. Scrolling dives into an ASCII chrome head, walks down a
 server aisle that tells my path (studies, companies, research) and opens onto a game world where the projects live.
@@ -22,14 +22,14 @@ Static site in TypeScript and WebGL2 with hand-written shaders, no framework.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://pulse-anime-demo.vercel.app"><img src=".github/assets/pulseanime.jpg" alt="PulseAnime"></a>
+<a href="https://pulse-anime-demo.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/pulseanime-dark.webp"><img src=".github/assets/pulseanime-light.webp" alt="PulseAnime"></picture></a>
 <br><b><a href="https://github.com/Jules-mlrd/PulseAnime">PulseAnime</a></b> · ESME final-year project, team of three
 <br>Real-time audio-reactive generative art in the browser: FFT analysis of the microphone or an audio file drives
 particles, L-systems and shaders. <a href="https://pulse-anime-demo.vercel.app">Live demo</a>.
 <br>My part: visual scenes and shaders, app architecture and integration, project lead.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Jules-mlrd/CHOCOFIT"><img src=".github/assets/chocofit.jpg" alt="Chocofit"></a>
+<a href="https://github.com/Jules-mlrd/CHOCOFIT"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/chocofit-dark.webp"><img src=".github/assets/chocofit-light.webp" alt="Chocofit"></picture></a>
 <br><b><a href="https://github.com/Jules-mlrd/CHOCOFIT">Chocofit</a></b> · personal project
 <br>Offline-first workout planner and tracker for a coach and a few athletes. Installable PWA with a local database,
 sync to Supabase under row-level security, and end-to-end tests on an emulated iPhone.
@@ -37,13 +37,13 @@ sync to Supabase under row-level security, and end-to-end tests on an emulated i
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Jules-mlrd/locatif"><img src=".github/assets/locatif.jpg" alt="Locatif"></a>
+<a href="https://github.com/Jules-mlrd/locatif"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/locatif-dark.webp"><img src=".github/assets/locatif-light.webp" alt="Locatif"></picture></a>
 <br><b><a href="https://github.com/Jules-mlrd/locatif">Locatif</a></b> · personal project
 <br>Rental-listing watcher for Paris: reads about twenty sites politely, alerts my phone and keeps a board with a map.
 Python, Flask, Postgres.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Jules-mlrd/immobilier_suzanne"><img src=".github/assets/immobilier.jpg" alt="Suzanne Immobilier"></a>
+<a href="https://github.com/Jules-mlrd/immobilier_suzanne"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/immobilier-dark.webp"><img src=".github/assets/immobilier-light.webp" alt="Suzanne Immobilier"></picture></a>
 <br><b><a href="https://github.com/Jules-mlrd/immobilier_suzanne">Suzanne Immobilier</a></b> · freelance
 <br>Website for a rental agency with listings, a tenant area and an admin dashboard. Next.js 15, React 19,
 Tailwind CSS.
