@@ -26,6 +26,7 @@ Static site in TypeScript and WebGL2 with hand-written shaders, no framework.
 <br><b><a href="https://github.com/Jules-mlrd/PulseAnime">PulseAnime</a></b> · ESME final-year project, team of three
 <br>Real-time audio-reactive generative art in the browser: FFT analysis of the microphone or an audio file drives
 particles, L-systems and shaders. <a href="https://pulse-anime-demo.vercel.app">Live demo</a>.
+<br>My part: visual scenes and shaders, app architecture and integration, project lead.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Jules-mlrd/CHOCOFIT"><img src=".github/assets/chocofit.jpg" alt="Chocofit"></a>
